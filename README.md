@@ -1,5 +1,3 @@
-## Hi there 👋
- 
 
 # Ahmed Elbardawell
 ### Flutter Developer | Mobile Application Development
