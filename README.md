@@ -33,7 +33,8 @@ A Flutter application combining children's stories and shopping features with au
 
 ### Resume
 
-[View My CV (PDF)](./سيرة%20ذاتية.pdf)
+[View My CV (PDF)](./Ahmed_Elbardawell_CV.pdf)
+
 
 ### Contact Me
 
